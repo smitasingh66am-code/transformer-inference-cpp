@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(weather_transformer LANGUAGES CXX)
+find_package(Threads REQUIRED)
+add_executable(weather src/main.cpp)
+target_compile_features(weather PRIVATE cxx_std_17)
+target_link_libraries(weather PRIVATE Threads::Threads)
